@@ -1050,7 +1050,7 @@
       ],
       "website": null,
       "status": "active",
-      "verification_status": "unverified",
+      "verification_status": "partially_verified",
       "subcategory": null,
       "features": {},
       "additional_services": [],
@@ -1059,7 +1059,7 @@
       "official_name": null,
       "original_name": null,
       "country": "Азербайджан",
-      "coord_source": null,
+      "coord_source": "OpenStreetMap way/253082269",
       "description_source": null
     },
     {
@@ -10640,8 +10640,8 @@
     {
       "id": 990200,
       "title": "Бакинский зоопарк",
-      "description": "Современный зоологический парк Баку после масштабной реконструкции. Здесь есть просторные вольеры, акватеррариум, контактная зона, искусственное озеро и детская площадка.",
-      "category": "park",
+      "description": "Бакинский зоопарк с контактной зоной, лемурами, альпаками, ламами и капибарами. На официальном сайте отдельно указаны контактный зоопарк и капибары; перед визитом проверьте доступность конкретной зоны.",
+      "category": "zoo",
       "latitude": 40.392953,
       "longitude": 49.848972,
       "image": "https://azerbaijan.travel/resize3000/center/pages/3215/e25e1eb8-0827-4699-a9c7-1a68005244c1.jpg",
@@ -10660,12 +10660,13 @@
       "source_urls": [
         "https://bakuzoo.az/en/contact",
         "https://azerbaijan.travel/exciting-wildlife-in-the-city-center",
-        "https://commons.wikimedia.org/wiki/Category:Baku_Zoo"
+        "https://commons.wikimedia.org/wiki/Category:Baku_Zoo",
+        "https://bakuzoo.az/ru/"
       ],
       "website": "https://bakuzoo.az/en/",
       "status": "active",
       "verification_status": "verified",
-      "subcategory": "Зоопарки и семейный отдых",
+      "subcategory": "Зоопарк, контактная зона, капибары и ламы",
       "features": {},
       "additional_services": [],
       "photo_sources": [
